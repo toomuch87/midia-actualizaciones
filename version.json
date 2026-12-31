@@ -1,7 +1,7 @@
 {
- "versionCode": 13,
- "versionName": "2.0",
+ "versionCode": 14,
+ "versionName": "2.1",
  "apk": "MiDia.apk",
- "sha256": "1750fa1640b5c1d77fa9be545dc0ec92c95c7213db9fb71b04a534060a47069b",
- "notas": "Gastos fijos, editar, presupuesto, saldos y pases, bloqueo con huella o PIN, series, cronómetro, lista de compras y resumen semanal"
+ "sha256": "30fedcd5f632e1ec08fa75fe0d39321576a820225f3421af8fa8e92d0c803954",
+ "notas": "Podés agregar tus propias actividades (lectura, etc.) y elegir los días"
 }
