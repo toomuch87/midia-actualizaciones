@@ -1,7 +1,7 @@
 {
- "versionCode": 12,
- "versionName": "1.11",
+ "versionCode": 13,
+ "versionName": "2.0",
  "apk": "MiDia.apk",
- "sha256": "dc343bf05522eedab4cea9a4fbb98d3fd1abb3d2bd1293d74bf998d74f74a882",
- "notas": "Corrige la pérdida de datos: guardado inmediato y copias automáticas."
+ "sha256": "1750fa1640b5c1d77fa9be545dc0ec92c95c7213db9fb71b04a534060a47069b",
+ "notas": "Gastos fijos, editar, presupuesto, saldos y pases, bloqueo con huella o PIN, series, cronómetro, lista de compras y resumen semanal"
 }
