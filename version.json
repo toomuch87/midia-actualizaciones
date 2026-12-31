@@ -1,7 +1,7 @@
 {
- "versionCode": 10,
- "versionName": "1.9",
+ "versionCode": 11,
+ "versionName": "1.10",
  "apk": "MiDia.apk",
- "sha256": "a3be6b0e5f38febbb94d49deb4297e8fbb6af418999b2e6a63e7d5629e32a0ca",
- "notas": "Actualizaciones automáticas desde la app."
+ "sha256": "7496a960aabe7b7cf060b41ada03ac3409f9b6101e5f46b47c48dc2bef6763e9",
+ "notas": "Ahora podés crear tus categorías de gastos. Incluye IAs."
 }
