@@ -1,7 +1,7 @@
 {
- "versionCode": 11,
- "versionName": "1.10",
+ "versionCode": 12,
+ "versionName": "1.11",
  "apk": "MiDia.apk",
- "sha256": "7496a960aabe7b7cf060b41ada03ac3409f9b6101e5f46b47c48dc2bef6763e9",
- "notas": "Ahora podés crear tus categorías de gastos. Incluye IAs."
+ "sha256": "dc343bf05522eedab4cea9a4fbb98d3fd1abb3d2bd1293d74bf998d74f74a882",
+ "notas": "Corrige la pérdida de datos: guardado inmediato y copias automáticas."
 }
